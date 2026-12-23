@@ -14,7 +14,7 @@ import '../../widgets/settings_scaffold.dart';
 class SupportScreen extends StatelessWidget {
   const SupportScreen({super.key});
 
-  static const url = 'https://vespertv.app/support.html';
+  static const url = 'https://pluggedin.info';
 
   @override
   Widget build(BuildContext context) {
@@ -45,7 +45,7 @@ class SupportScreen extends StatelessWidget {
                 children: [
                   Text(tr('Scan with your phone, or open')),
                   const SizedBox(height: 4),
-                  const SelectableText('vespertv.app/support.html',
+                  const SelectableText('pluggedin.info',
                       style:
                           TextStyle(fontSize: 18, fontWeight: FontWeight.w700)),
                   if (!tv) ...[

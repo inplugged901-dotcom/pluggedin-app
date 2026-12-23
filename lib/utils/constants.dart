@@ -1346,9 +1346,9 @@ class AppConstants {
     // plain white.
     CyberpunkPalette(
       id: 'minimal',
-      label: 'Platinum',
-      primary: Color(0xFFF0C75E),
-      secondary: Color(0xFFC9781A),
+      label: 'Plugged In',
+      primary: Color(0xFF00D5E8),
+      secondary: Color(0xFFE91E8C),
       isMinimal: true,
     ),
     CyberpunkPalette(

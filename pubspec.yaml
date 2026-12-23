@@ -1,5 +1,5 @@
 name: nox_iptv
-description: "VesperTV - an M3U/EPG IPTV player for Android phones, boxes, and Firesticks."
+description: "Plugged In - an M3U/EPG IPTV player for Android phones, boxes, and Firesticks. Based on VesperTV (GPL-3.0)."
 publish_to: 'none'
 version: 1.0.78+1397
 

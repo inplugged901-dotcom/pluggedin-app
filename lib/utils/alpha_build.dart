@@ -7,7 +7,7 @@
 /// `--android-project-arg=vesperAlpha=true --dart-define=VESPER_ALPHA=true`.
 /// It never offers the regular app's updates (they would install the other
 /// app); new alpha builds come through the alpha group.
-const bool kAlphaBuild = bool.fromEnvironment('VESPER_ALPHA');
+const bool kAlphaBuild = true; // Plugged In fork: never offer official VesperTV updates
 
 /// The name the app shows for itself: "VesperTV Alpha" in the alpha build.
-const String kAppDisplayName = kAlphaBuild ? 'VesperTV Alpha' : 'VesperTV';
+const String kAppDisplayName = 'Plugged In';
