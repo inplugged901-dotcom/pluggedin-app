@@ -47,21 +47,21 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "info.pluggedin.app"
+        applicationId = "info.pluggedin.test"
         manifestPlaceholders += mapOf(
-            "appLabel" to "Plugged In",
+            "appLabel" to "Plugged In Test",
             "appIcon" to "@mipmap/pluggedin_launcher",
             "appBanner" to "@drawable/pluggedin_banner",
             // Launcher cards and the sync page open the app through this scheme: the alpha's own, or a
             // stable app's cards would ask which app opens them.
-            "linkScheme" to "pluggedin",
+            "linkScheme" to "pluggedin-test",
             // The phone-camera sync link stays the regular app's (verified for it only).
             "pairHost" to "pair.pluggedin.invalid",
         )
         // The TV launcher's search (res/xml/searchable.xml, LauncherSearchProvider.kt): an XML
         // resource can't read manifest placeholders, so the provider's authority comes from here.
         resValue("string", "vesper_search_authority", "$applicationId.search")
-        resValue("string", "vesper_search_label", "Plugged In")
+        resValue("string", "vesper_search_label", "Plugged In Test")
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
